@@ -29,39 +29,39 @@ Bagus Erwanto, a tech enthusiast fresh out of Universitas Duta Bangsa Surakarta.
 ```typescript
 Coding Time Tracker🙆‍♂️
 
-Period: 01 Mar 2022 - 28 Nov 2026
+Period: 01 Mar 2022 - 29 Nov 2026
 Total Time: 5082 hrs 11 mins
 
 💻 Languages (Mastery Level):
-TypeScript      1965 hrs 57 mins     █████████████████████████ 165.74 %
-JavaScript      1009 hrs 7 mins      ████████████░░░░░░░░░░░░░  85.07 %
-Python          725 hrs 34 mins      █████████░░░░░░░░░░░░░░░░  61.17 %
-C++             718 hrs 27 mins      █████████░░░░░░░░░░░░░░░░  60.57 %
-HTML            241 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░  20.35 %
-Vue             108 hrs 24 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   9.14 %
-CSS             104 hrs 20 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   8.80 %
-Go              83 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.03 %
-Java            59 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.05 %
-Rust            29 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   2.45 %
+TypeScript      1965 hrs 57 mins     █████████████████████████ 165.64 %
+JavaScript      1009 hrs 7 mins      ████████████░░░░░░░░░░░░░  85.02 %
+Python          725 hrs 34 mins      █████████░░░░░░░░░░░░░░░░  61.13 %
+C++             718 hrs 27 mins      █████████░░░░░░░░░░░░░░░░  60.53 %
+HTML            241 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░  20.34 %
+Vue             108 hrs 24 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   9.13 %
+CSS             104 hrs 20 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   8.79 %
+Go              83 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.02 %
+Java            59 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.04 %
+Rust            29 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   2.44 %
 Shell           15 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   1.27 %
 PHP             12 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   1.04 %
 Dockerfile      7 hrs 47 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   0.66 %
 Kotlin          1 hrs 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   0.13 %
 
 ⚡ Frameworks (Mastery Level):
-React           1359 hrs 1 mins      █████████████████░░░░░░░░ 114.57 %
-Tailwind CSS    1190 hrs 39 mins     ███████████████░░░░░░░░░░ 100.38 %
-Express.js      1045 hrs 33 mins     █████████████░░░░░░░░░░░░  88.15 %
-Next.js         549 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░  46.31 %
-Vite            470 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░  39.64 %
-React Native    339 hrs 36 mins      ████░░░░░░░░░░░░░░░░░░░░░  28.63 %
-Mongoose        328 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░  27.66 %
-Flask           275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.20 %
-SQLAlchemy      275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.20 %
-Supabase        211 hrs 58 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  17.87 %
-Vue.js          198 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  16.76 %
+React           1359 hrs 1 mins      █████████████████░░░░░░░░ 114.51 %
+Tailwind CSS    1190 hrs 39 mins     ███████████████░░░░░░░░░░ 100.32 %
+Express.js      1045 hrs 33 mins     █████████████░░░░░░░░░░░░  88.09 %
+Next.js         549 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░  46.28 %
+Vite            470 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░  39.61 %
+React Native    339 hrs 36 mins      ████░░░░░░░░░░░░░░░░░░░░░  28.61 %
+Mongoose        328 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░  27.64 %
+Flask           275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.19 %
+SQLAlchemy      275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.19 %
+Supabase        211 hrs 58 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  17.86 %
+Vue.js          198 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  16.75 %
 Jest            88 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.50 %
-FastAPI         66 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.64 %
+FastAPI         66 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.63 %
 Axum            48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.12 %
 Serde           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.12 %
 Tokio           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.12 %
