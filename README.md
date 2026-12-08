@@ -29,15 +29,15 @@ Bagus Erwanto, a tech enthusiast fresh out of Universitas Duta Bangsa Surakarta.
 ```typescript
 Coding Time Tracker🙆‍♂️
 
-Period: 01 Mar 2022 - 07 Dec 2026
+Period: 01 Mar 2022 - 08 Dec 2026
 Total Time: 5082 hrs 11 mins
 
 💻 Languages (Mastery Level):
-TypeScript      1965 hrs 57 mins     █████████████████████████ 164.88 %
-JavaScript      1009 hrs 7 mins      ████████████░░░░░░░░░░░░░  84.63 %
-Python          725 hrs 34 mins      █████████░░░░░░░░░░░░░░░░  60.85 %
-C++             718 hrs 27 mins      █████████░░░░░░░░░░░░░░░░  60.26 %
-HTML            241 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░  20.24 %
+TypeScript      1965 hrs 57 mins     █████████████████████████ 164.79 %
+JavaScript      1009 hrs 7 mins      ████████████░░░░░░░░░░░░░  84.59 %
+Python          725 hrs 34 mins      █████████░░░░░░░░░░░░░░░░  60.82 %
+C++             718 hrs 27 mins      █████████░░░░░░░░░░░░░░░░  60.22 %
+HTML            241 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░  20.23 %
 Vue             108 hrs 24 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   9.09 %
 CSS             104 hrs 20 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   8.75 %
 Go              83 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   6.99 %
@@ -49,22 +49,22 @@ Dockerfile      7 hrs 47 mins        █░░░░░░░░░░░░░�
 Kotlin          1 hrs 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   0.13 %
 
 ⚡ Frameworks (Mastery Level):
-React           1359 hrs 1 mins      █████████████████░░░░░░░░ 113.98 %
-Tailwind CSS    1190 hrs 39 mins     ███████████████░░░░░░░░░░  99.86 %
-Express.js      1045 hrs 33 mins     █████████████░░░░░░░░░░░░  87.69 %
-Next.js         549 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░  46.07 %
-Vite            470 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░  39.43 %
-React Native    339 hrs 36 mins      ████░░░░░░░░░░░░░░░░░░░░░  28.48 %
-Mongoose        328 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░  27.52 %
-Flask           275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.08 %
-SQLAlchemy      275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.08 %
-Supabase        211 hrs 58 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  17.78 %
-Vue.js          198 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  16.68 %
+React           1359 hrs 1 mins      █████████████████░░░░░░░░ 113.91 %
+Tailwind CSS    1190 hrs 39 mins     ███████████████░░░░░░░░░░  99.80 %
+Express.js      1045 hrs 33 mins     █████████████░░░░░░░░░░░░  87.64 %
+Next.js         549 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░  46.04 %
+Vite            470 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░  39.41 %
+React Native    339 hrs 36 mins      ████░░░░░░░░░░░░░░░░░░░░░  28.47 %
+Mongoose        328 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░  27.50 %
+Flask           275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.07 %
+SQLAlchemy      275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  23.07 %
+Supabase        211 hrs 58 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  17.77 %
+Vue.js          198 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  16.67 %
 Jest            88 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.46 %
-FastAPI         66 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.61 %
-Axum            48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.10 %
-Serde           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.10 %
-Tokio           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.10 %
+FastAPI         66 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.60 %
+Axum            48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.09 %
+Serde           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.09 %
+Tokio           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.09 %
 Firebase        36 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   3.02 %
 ```
 <!-- language_times_end -->
