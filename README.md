@@ -29,19 +29,19 @@ Bagus Erwanto, a tech enthusiast fresh out of Universitas Duta Bangsa Surakarta.
 ```typescript
 Coding Time Tracker🙆‍♂️
 
-Period: 01 Mar 2022 - 25 Dec 2026
+Period: 01 Mar 2022 - 26 Dec 2026
 Total Time: 5082 hrs 11 mins
 
 💻 Languages (Mastery Level):
-TypeScript      1965 hrs 57 mins     █████████████████████████ 163.20 %
-JavaScript      1009 hrs 7 mins      ████████████░░░░░░░░░░░░░  83.77 %
-Python          725 hrs 34 mins      █████████░░░░░░░░░░░░░░░░  60.23 %
-C++             718 hrs 27 mins      █████████░░░░░░░░░░░░░░░░  59.64 %
-HTML            241 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░  20.03 %
-Vue             108 hrs 24 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   9.00 %
+TypeScript      1965 hrs 57 mins     █████████████████████████ 163.10 %
+JavaScript      1009 hrs 7 mins      ████████████░░░░░░░░░░░░░  83.72 %
+Python          725 hrs 34 mins      █████████░░░░░░░░░░░░░░░░  60.20 %
+C++             718 hrs 27 mins      █████████░░░░░░░░░░░░░░░░  59.61 %
+HTML            241 hrs 21 mins      ███░░░░░░░░░░░░░░░░░░░░░░  20.02 %
+Vue             108 hrs 24 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   8.99 %
 CSS             104 hrs 20 mins      █░░░░░░░░░░░░░░░░░░░░░░░░   8.66 %
-Go              83 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   6.92 %
-Java            59 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.97 %
+Go              83 hrs 20 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   6.91 %
+Java            59 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.96 %
 Rust            29 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   2.41 %
 Shell           15 hrs 6 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   1.25 %
 PHP             12 hrs 17 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   1.02 %
@@ -49,22 +49,22 @@ Dockerfile      7 hrs 47 mins        █░░░░░░░░░░░░░�
 Kotlin          1 hrs 35 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   0.13 %
 
 ⚡ Frameworks (Mastery Level):
-React           1359 hrs 1 mins      █████████████████░░░░░░░░ 112.81 %
-Tailwind CSS    1190 hrs 39 mins     ███████████████░░░░░░░░░░  98.84 %
-Express.js      1045 hrs 33 mins     █████████████░░░░░░░░░░░░  86.79 %
-Next.js         549 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░  45.59 %
-Vite            470 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░  39.03 %
-React Native    339 hrs 36 mins      ████░░░░░░░░░░░░░░░░░░░░░  28.19 %
-Mongoose        328 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░  27.24 %
-Flask           275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  22.85 %
-SQLAlchemy      275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  22.85 %
-Supabase        211 hrs 58 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  17.60 %
-Vue.js          198 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  16.51 %
-Jest            88 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.39 %
+React           1359 hrs 1 mins      █████████████████░░░░░░░░ 112.75 %
+Tailwind CSS    1190 hrs 39 mins     ███████████████░░░░░░░░░░  98.78 %
+Express.js      1045 hrs 33 mins     █████████████░░░░░░░░░░░░  86.74 %
+Next.js         549 hrs 15 mins      ██████░░░░░░░░░░░░░░░░░░░  45.57 %
+Vite            470 hrs 8 mins       █████░░░░░░░░░░░░░░░░░░░░  39.01 %
+React Native    339 hrs 36 mins      ████░░░░░░░░░░░░░░░░░░░░░  28.18 %
+Mongoose        328 hrs 5 mins       ████░░░░░░░░░░░░░░░░░░░░░  27.22 %
+Flask           275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  22.84 %
+SQLAlchemy      275 hrs 15 mins      ███░░░░░░░░░░░░░░░░░░░░░░  22.84 %
+Supabase        211 hrs 58 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  17.59 %
+Vue.js          198 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░  16.50 %
+Jest            88 hrs 58 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   7.38 %
 FastAPI         66 hrs 51 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   5.55 %
-Axum            48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.06 %
-Serde           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.06 %
-Tokio           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.06 %
+Axum            48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.05 %
+Serde           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.05 %
+Tokio           48 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   4.05 %
 Firebase        36 hrs 0 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   2.99 %
 ```
 <!-- language_times_end -->
